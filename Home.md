@@ -1,5 +1,10 @@
 # **Welcome to the debranding-project wiki!**
 ***
+## **Pythn "Files" important links** 👍 
+
+* [Working with files in python](https://realpython.com/working-with-files-in-python/)
+* [File I/O](https://dbader.org/blog/python-file-io)
+* [String contains "in/find"](https://www.afternerd.com/blog/python-string-contains/)
 
 ## **Important links** 💯 
 
@@ -13,10 +18,11 @@
 * [Odoo Environment](https://odoo-new-api-guide-line.readthedocs.io/en/latest/environment.html)
 
 
-## **General links (Odoo 12 documentation)** 🥇 
+## **General links** 🥇 
 
-1. [Howtos](https://www.odoo.com/documentation/12.0/howtos/)
-2. [References](https://www.odoo.com/documentation/12.0/reference/)
+1. [Odoo Howtos](https://www.odoo.com/documentation/12.0/howtos/) * (Odoo 12 documentation)
+2. [Odoo References](https://www.odoo.com/documentation/12.0/reference/) * (Odoo 12 documentation)
+3. [Python References](https://docs.python.org/3/reference/index.html)
 
 ***
 ## **Others**
