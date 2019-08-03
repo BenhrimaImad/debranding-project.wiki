@@ -5,7 +5,7 @@
 * [Working with files in python](https://realpython.com/working-with-files-in-python/)
 * [File I/O](https://dbader.org/blog/python-file-io)
 * [String contains "in/find"](https://www.afternerd.com/blog/python-string-contains/)
-
+* [os.walk](https://docs.python.org/3/library/os.html#os.walk)
 * [Open file in folder](https://stackoverflow.com/a/18262324)
 
 ## **Important links** 💯 
