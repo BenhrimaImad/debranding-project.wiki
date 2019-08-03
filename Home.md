@@ -6,6 +6,8 @@
 * [File I/O](https://dbader.org/blog/python-file-io)
 * [String contains "in/find"](https://www.afternerd.com/blog/python-string-contains/)
 
+* [Open file in folder](https://stackoverflow.com/a/18262324)
+
 ## **Important links** 💯 
 
 * [Using binary fields in Odoo (image storing)](http://learnopenerp.blogspot.com/2016/06/using-binary-fields-in-odoo.html)
