@@ -8,7 +8,6 @@
 
 ## **Important links** 💯 
 
-* [Python (w3schools)](https://www.w3schools.com/python/python_getstarted.asp)
 * [Using binary fields in Odoo (image storing)](http://learnopenerp.blogspot.com/2016/06/using-binary-fields-in-odoo.html)
 * [How to create a module from scratch "Odoo 12"](https://www.youtube.com/watch?v=PkzNBCvmZe8)
 * [How create module "Odoo 10"](https://www.cybrosys.com/blog/how-create-module-odoo)
@@ -23,7 +22,8 @@
 
 1. [Odoo Howtos](https://www.odoo.com/documentation/12.0/howtos/) * (Odoo 12 documentation)
 2. [Odoo References](https://www.odoo.com/documentation/12.0/reference/) * (Odoo 12 documentation)
-3. [Python References](https://docs.python.org/3/reference/index.html)
+3. [Python References (docs.python.org)](https://docs.python.org/3/reference/index.html)
+4. [Python (w3schools)](https://www.w3schools.com/python/python_getstarted.asp)
 
 ***
 ## **Others**
