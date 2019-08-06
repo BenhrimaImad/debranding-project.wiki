@@ -18,6 +18,7 @@
 * [Module Manifests (Odoo 12 documentation)](https://www.odoo.com/documentation/12.0/reference/module.html)
 * [Method and decorator](https://odoo-new-api-guide-line.readthedocs.io/en/latest/decorator.html)
 * [Odoo Environment](https://odoo-new-api-guide-line.readthedocs.io/en/latest/environment.html)
+* [Odoo dialog box (where ?)](https://shop.vitraining.com/blog/our-blog-1/post/change-odoo-on-all-dialog-boxes-25)
 
 
 ## **General links** 🥇 
